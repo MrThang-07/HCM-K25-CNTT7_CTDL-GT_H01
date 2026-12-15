@@ -52,7 +52,7 @@ class LinkedQueue:
         if self.head is None :
             raise IndexError("hàng đợi rỗng")
         value = self.head.value
-        self.head = self.head.value
+        self.head = self.head.next
         self._size -=1
         if self.head is None :
             self.tail = None
